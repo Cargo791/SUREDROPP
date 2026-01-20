@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sure Drop</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css" integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm" crossorigin="anonymous"/>
+    <script src="https://kit.fontawesome.com/abc1234567.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="boost min-h-screen">
+        <header class="relative inset-x-0 top-0 z-50">
+            <nav aria-label="Global" class="ghost flex items-center justify-between p-6 lg:px-8 fixed top-0 right-0 left-0 transition-all duration-500 bg-transparent z-50">
+                
+                <div class="flex lg:hidden items-center justify-between w-full">
+                    <button id="menu-btn" type="button" class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-black focus:outline-none transition-transform duration-300 hover:scale-105">
+                        <span class="sr-only">Open main menu</span>
+                        <svg id="menu-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" class="size-7 font-bold">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                        </svg>
+                    </button>
+                    <a href="#" class="flex-1 text-center -m-1.5 p-1.5 transition-transform duration-300 hover:scale-105">
+                        <span class="sr-only">Arrow Logistics</span>
+                        <img src="./logos.jpeg" alt="Arrow Logistics" class="h-10 w-auto rounded-full mx-auto" />
+                    </a>
+                    <a href="#" class="-m-2.5 inline-flex items-center justify-center rounded-md p-2.5 text-black transition-transform duration-300 hover:scale-105">
+                        <span class="sr-only">Track / Profile</span>
+                        <i class="fas fa-user text-xl"></i>
+                    </a>
+                </div>
+
+                
+                <div class="hidden lg:flex lg:items-center lg:justify-between w-full">
+                    <div class="flex lg:flex-1">
+                        <a href="#" class="-m-1.5 p-1.5 transition-transform duration-300 hover:scale-105">
+                            <img src="./logos.jpeg" alt="Arrow Logistics" class="h-10 w-auto rounded-full" />
+                        </a>
+                    </div>
+                    <div class="lg:flex lg:gap-x-12">
+                        <a href="#" class="text-sm font-semibold text-white hover:text-gray-200 transition-colors duration-300">Home</a>
+                        <a href="#" class="text-sm font-semibold text-white hover:text-gray-200 transition-colors duration-300">About Us</a>
+                        <a href="./contact.html" class="text-sm font-semibold text-white hover:text-gray-200 transition-colors duration-300">Customer Service</a>
+                        <a href="./service.html" class="text-sm font-semibold text-white hover:text-gray-200 transition-colors duration-300">Service</a>
+                    </div>
+                    <div class="lg:flex lg:flex-1 lg:justify-end">
+                        <a href="#" class="text-sm font-semibold text-white hover:text-gray-200 transition-colors duration-300">Track <span aria-hidden="true">→</span></a>
+                    </div>
+                </div>
+            </nav>
+
+            <!-- Mobile Menu – aligned to the right -->
+            <div id="mobile-menu" class="hidden fixed inset-x-0 top-16 z-40 bg-[#F5F5F0] shadow-xl py-10 px-6 lg:hidden transition-all duration-300 ease-in-out">
+                <div class="flex flex-col items-start space-y-6 text-black">
+                    <a href="#" class="text-xl font-bold hover:text-gray-700 transition-all duration-300 hover:translate-x-2">Home</a>
+                    <a href="#" class="text-xl font-bold hover:text-gray-700 transition-all duration-300 hover:translate-x-2">About Us</a>
+                    <a href="./contact.html" class="text-xl font-bold hover:text-gray-700 transition-all duration-300 hover:translate-x-2">Customer Service</a>
+                    <a href="./service.html" class="text-xl font-bold hover:text-gray-700 transition-all duration-300 hover:translate-x-2">Service</a>
+                    <a href="#" class="text-xl font-bold hover:text-gray-700 transition-all duration-300 hover:translate-x-2">Track →</a>
+                </div>
+            </div>
+        </header>
+
+       <div class="relative isolate px-6 pt-14 lg:px-8">
+    <div aria-hidden="true" class="absolute inset-x-0 -top-40 -z-10 transform-gpu overflow-hidden blur-3xl sm:-top-80">
+      <div style="clip-path: polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)" class="relative left-[calc(50%-11rem)] aspect-[1155/678] w-[36.125rem] -translate-x-1/2 rotate-[30deg] bg-gradient-to-tr from-[#ff80b5] to-[#9089fc] opacity-30 sm:left-[calc(50%-30rem)] sm:w-[72.1875rem]"></div>
+    </div>
+   <div class="mx-auto max-w-2xl py-20 sm:py-32 lg:py-48">
+
+      
+     <section class="bg-transparent min-h-screen flex flex-col items-center justify-center text-center px-6 md:px-12">
+  <h1 class="text-4xl sm:text-6xl font-medium text-[#0F172A] font-montserrat tracking-tight text-balance">
+  <span class="font-montserrat font-normal">LEADER IN </span><br> <span class="font-montserrat font-extrabold text-[#1D4ED8]">SHIPPING & LOGISTICS</span>
+</h1>
+
+
+  <p class="mt-4 text-lg text-gray-600 max-w-2xl">
+    
+  </p>
+<form id="trackingForm" class="mt-10 flex flex-col sm:flex-row items-center gap-4 w-full max-w-2xl mx-auto">
+  <input
+    type="text"
+    id="trackingId"
+    placeholder="Enter your Tracking ID"
+    class="w-full sm:flex-1 border border-[#E2E8F0] rounded-md px-6 py-4 text-gray-800 focus:outline-none focus:border-[#2563EB] focus:ring-2 focus:ring-[#2563EB]/30 shadow-sm transition-all duration-200"
+    required
+  />
+  <button
+    type="submit"
+    class="bg-[#0a3f91] hover:bg-[#0b5ed7] text-white font-semibold rounded-md px-10 py-4 transition-all duration-300 shadow-md hover:shadow-lg hover:-translate-y-0.5 w-full sm:w-auto min-w-[160px] flex items-center justify-center gap-2"
+  >
+    Track
+    <span aria-hidden="true">→</span>
+  </button>
+</form>
+
+    
+
+  <!-- Tracking Result -->
+  <div id="trackingResult" class="mt-6 flex justify-start text-left"></div>
+</div>
+
+
+
+        </div>
+      </div>
+    </div>
+    <section >
+        
+        <div class="text-center bg-[#F5F5F0] pt-[40px] pb-[40px]">
+ 
+  <!-- Our Valuable Features / Solutions Section -->
+<!-- Our Valuable Features / Solutions Section -->
+<section class="py-16 md:py-24 bg-[#F5F5F0]">
+  <div class="max-w-7xl mx-auto px-6">
+    <!-- Title + underline -->
+    <div class="text-center mb-12">
+      <h2 class="text-4xl md:text-5xl font-bold text-gray-900">
+        Our Solutions
+      </h2>
+      
+      <div class="mt-4 h-1 w-24 mx-auto rounded-full bg-blue-600"></div>
+       <p class="pt-[10px] pl-[20px] pr-[20px]">As well as being global leader in shipping, our worldwide teams of industry specific experts mean we can offer our customers round-the-clock personalized service. This ensures we deliver fast and reliable transit times, amd that we provide the best solution you needs.</p>
+  
+    </div>
+
+    <!-- Carousel container -->
+    <div class="relative overflow-hidden">
+      <!-- Cards wrapper -->
+      <div 
+         id="solutions-carousel-main" 
+        class="flex transition-transform duration-700 ease-in-out lg:flex-row lg:gap-10 gap-[10px] flex-nowrap"
+      >
+        <!-- Card 1 -->
+        <div class="min-w-full lg:min-w-0 lg:flex-1 relative rounded-2xl overflow-hidden shadow-xl h-[360px] md:h-[400px]">
+          <img src="./WhatsApp Image 2026-01-18 at 11.46.24 (1).jpeg" 
+               alt="Air Fright" 
+               class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent"></div>
+          <div class="relative z-10 h-full flex items-center justify-center text-center p-6 text-white">
+            <div class="max-w-xl">
+              <h3 class="text-2xl md:text-3xl font-bold mb-3">Air Fright</h3>
+              <p class="text-base md:text-lg opacity-90">
+                Nationwide same-day and express options with real-time tracking.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="min-w-full lg:min-w-0 lg:flex-1 relative rounded-2xl overflow-hidden shadow-xl h-[360px] md:h-[400px]">
+          <img src="./WhatsApp Image 2026-01-18 at 11.46.24.jpeg" 
+               alt="Sea Fright" 
+               class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent"></div>
+          <div class="relative z-10 h-full flex items-center justify-center text-center p-6 text-white">
+            <div class="max-w-xl">
+              <h3 class="text-2xl md:text-3xl font-bold mb-3">Sea Fright</h3>
+              <p class="text-base md:text-lg opacity-90">
+                Professional packing and insurance for fragile & valuable items.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="min-w-full lg:min-w-0 lg:flex-1 relative rounded-2xl overflow-hidden shadow-xl h-[360px] md:h-[400px]">
+          <img src="./WhatsApp Image 2026-01-18 at 11.46.25 (1).jpeg" 
+               alt="Real-time Tracking" 
+               class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent"></div>
+          <div class="relative z-10 h-full flex items-center justify-center text-center p-6 text-white">
+            <div class="max-w-xl">
+              <h3 class="text-2xl md:text-3xl font-bold mb-3">Door Delivery</h3>
+              <p class="text-base md:text-lg opacity-90">
+                GPS-enabled updates from pickup to final delivery.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="min-w-full lg:min-w-0 lg:flex-1 relative rounded-2xl overflow-hidden shadow-xl h-[360px] md:h-[400px]">
+          <img src="./WhatsApp Image 2026-01-18 at 11.46.25.jpeg" 
+               alt="Customer Support" 
+               class="absolute inset-0 w-full h-full object-cover">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/70 via-black/30 to-transparent"></div>
+          <div class="relative z-10 h-full flex items-center justify-center text-center p-6 text-white">
+            <div class="max-w-xl">
+              <h3 class="text-2xl md:text-3xl font-bold mb-3">Land Delivery</h3>
+              <p class="text-base md:text-lg opacity-90">
+                Dedicated team available anytime via phone, chat, or email.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Navigation buttons -->
+      <button 
+        id="prevBtn" 
+        class="lg:hidden absolute left-4 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-gray-900 p-4 rounded-full shadow-lg transition z-10"
+      >
+        ←
+      </button>
+      <button 
+        id="nextBtn" 
+        class="lg:hidden absolute right-4 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-gray-900 p-4 rounded-full shadow-lg transition z-10"
+      >
+        →
+      </button>
+    </div>
+    <div class="mt-[50px] mb-[50px]">
+     <button class="px-4 border-[3px] border-black border-solid py-2 bg-[#F5F5F0] text-black font-montserrat rounded-full pl-[50px] pr-[50px] pt-[10px] pb-[10px]">
+ <span class="text-bold">→</span> DISCOVER OUR SOLUTIONS
+</button>
+    </div>
+    
+
+  </div>
+  <!-- Two Card Carousel Section -->
+<section class="py-16 md:py-24 bg-gray-50">
+  <div class="max-w-5xl mx-auto px-6">
+
+    <!-- Title -->
+    <div class="text-center mb-12 mt-100">
+      
+    </div>
+
+    <!-- Carousel container -->
+    <div class="relative overflow-hidden">
+      
+
+      <!-- Cards -->
+      <div
+        id="solutions-carousel-mini"
+        class="flex gap-6 mt-[100px] transition-transform duration-700 ease-in-out flex-nowrap"
+      >
+
+        <!-- Card 1 -->
+        <div class="min-w-full bg-white rounded-2xl shadow-xl overflow-hidden">
+          <!-- Image -->
+          <div class="h-[220px]">
+            <img
+              src="./WhatsApp Image 2026-01-18 at 11.46.25.jpeg"
+              class="w-full h-full object-cover"
+              alt="Fast Delivery"
+            />
+          </div>
+
+          <!-- Text -->
+          <div class="p-6 text-center">
+            <h3 class="text-2xl font-bold text-gray-900 mb-3">
+              Fast Delivery
+            </h3>
+            <p class="text-gray-600">
+              Nationwide same-day and express delivery with tracking.
+            </p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="min-w-full bg-white rounded-2xl shadow-xl overflow-hidden">
+          <!-- Image -->
+          <div class="h-[220px]">
+            <img
+              src="./WhatsApp Image 2026-01-18 at 11.46.25 (1).jpeg"
+              class="w-full h-full object-cover"
+              alt="Live Tracking"
+            />
+          </div>
+
+          <!-- Text -->
+          <div class="p-6 text-center">
+            <h3 class="text-2xl font-bold text-gray-900 mb-3">
+              Live Tracking
+            </h3>
+            <p class="text-gray-600">
+              Real-time GPS updates from pickup to delivery.
+            </p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Dots -->
+      <div class="flex justify-center gap-3 mt-6">
+        <span class="dot w-3 h-3 rounded-full bg-blue-900"></span>
+        <span class="dot w-3 h-3 rounded-full bg-gray-400"></span>
+      </div>
+    </div>
+  </div>
+  
+</section>
+
+
+</section>
+
+</div>
+    </section>
+   <section
+  id="stats"
+  class="w-full bg-cover bg-center py-20"
+  style="background-image: url('./white bb.jpeg');"
+>
+  <!-- Heading -->
+  <h2 class="text-3xl sm:text-4xl md:text-5xl font-semibold text-center">
+    Moving The World Together
+  </h2>
+
+  <!-- Underline -->
+  <div class="mt-4 mb-14 h-2 w-24 mx-auto rounded-full bg-blue-600"></div>
+
+  <!-- Stats Grid -->
+  <div class="grid grid-cols-2 sm:grid-cols-2 lg:grid-cols-4 gap-y-16 gap-x-12 max-w-6xl mx-auto px-6">
+    
+    <!-- Customer Trust Rate -->
+    <div class="flex flex-col items-center text-center">
+      <img src="./crowd-of-users.png" alt="people" class="h-16 sm:h-20 md:h-24 mb-4">
+      <div class="counter text-3xl sm:text-4xl md:text-5xl font-bold text-blue-600" data-start="0" data-target="98" data-suffix="%">0</div>
+      <p class="mt-2 font-semibold leading-snug">Customer Trust<br>Rate</p>
+    </div>
+
+    <!-- Vessels -->
+    <div class="flex flex-col items-center text-center">
+      <img src="./cruise.png" alt="ship" class="h-16 sm:h-20 md:h-24 mb-4">
+      <div class="counter text-3xl sm:text-4xl md:text-5xl font-bold text-blue-600" data-start="0" data-target="90" data-suffix="+">0</div>
+      <p class="mt-2 font-semibold leading-snug">Vessels</p>
+    </div>
+
+    <!-- Million TEUs Carried -->
+    <div class="flex flex-col items-center text-center">
+      <img src="./container.png" alt="container" class="h-16 sm:h-20 md:h-24 mb-4">
+      <div class="counter text-3xl sm:text-4xl md:text-5xl font-bold text-blue-600" data-start="0" data-target="28" data-suffix="+">0</div>
+      <p class="mt-2 font-semibold leading-snug">Million TEUs<br>Carried Annually</p>
+    </div>
+
+    <!-- Offices -->
+    <div class="flex flex-col items-center text-center">
+      <img src="./office-building.png" alt="offices" class="h-16 sm:h-20 md:h-24 mb-4">
+      <div class="counter text-3xl sm:text-4xl md:text-5xl font-bold text-blue-600" data-start="0" data-target="30" data-suffix="+">0</div>
+      <p class="mt-2 font-semibold leading-snug">Offices</p>
+    </div>
+
+  </div>
+   <div class="mt-[50px] mb-[50px] flex justify-center">
+  <button
+    class="flex items-center gap-3
+           border-[3px] border-black
+           bg-[#F5F5F0] text-black font-montserrat
+           rounded-full
+           pl-[50px] pr-[50px] pt-[10px] pb-[10px]
+           transition-all duration-300 ease-in-out
+           hover:bg-[#ECECE5] hover:border-gray-700">
+    <img src="./right.png" alt="right" class="h-[20px] w-auto">
+    <span>Read more about SURE DROP</span>
+  </button>
+</div>
+
+<section class="bg-[#f9fafb] py-16">
+  <div class="max-w-6xl mx-auto px-4 text-center">
+    <!-- Heading -->
+    <h2 class="text-3xl font-bold text-gray-800 mb-10">
+      How It Works
+    </h2>
+    <p class="text-gray-600 max-w-2xl mx-auto mb-12">
+      Shipping with us is simple, fast, and secure. Here’s how we get your package from door to destination in just a few steps.
+    </p>
+
+    <!-- Steps Container -->
+    <div class="flex flex-col md:flex-row justify-center items-center gap-8">
+      
+      <!-- Step 1 -->
+      <div class="flex flex-col items-center bg-white shadow-md rounded-xl p-6 w-full md:w-1/4">
+        <div class="bg-blue-600 text-white rounded-full w-14 h-14 flex items-center justify-center text-xl font-bold mb-4">
+          1
+        </div>
+        <h4 class="text-xl font-semibold mb-2">Request a Pickup</h4>
+        <p class="text-gray-600 text-sm">
+          Book online or via our app. Our courier will come to your location to collect your package.
+        </p>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="flex flex-col items-center bg-white shadow-md rounded-xl p-6 w-full md:w-1/4">
+        <div class="bg-blue-600 text-white rounded-full w-14 h-14 flex items-center justify-center text-xl font-bold mb-4">
+          2
+        </div>
+        <h4 class="text-xl font-semibold mb-2">Package & Label</h4>
+        <p class="text-gray-600 text-sm">
+          Securely pack your items and attach the shipping label for smooth processing.
+        </p>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="flex flex-col items-center bg-white shadow-md rounded-xl p-6 w-full md:w-1/4">
+        <div class="bg-blue-600 text-white rounded-full w-14 h-14 flex items-center justify-center text-xl font-bold mb-4">
+          3
+        </div>
+        <h4 class="text-xl font-semibold mb-2">Track in Real-Time</h4>
+        <p class="text-gray-600 text-sm">
+          Monitor your shipment’s journey every step of the way with real-time tracking updates.
+        </p>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="flex flex-col items-center bg-white shadow-md rounded-xl p-6 w-full md:w-1/4">
+        <div class="bg-blue-600 text-white rounded-full w-14 h-14 flex items-center justify-center text-xl font-bold mb-4">
+          4
+        </div>
+        <h4 class="text-xl font-semibold mb-2">Delivered Safely</h4>
+        <p class="text-gray-600 text-sm">
+          Your package arrives safely and on time — directly to your recipient’s doorstep.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-[#f9fafb] py-16">
+  <div class="max-w-3xl mx-auto text-center px-4 mt-10">
+    <!-- Heading -->
+    <h2 class="text-3xl font-bold text-[#0A1F44] mb-4">Get a Quote</h2>
+    <p class="text-gray-600 mb-8">
+      Calculate your shipping cost instantly. Enter your shipment details below and get a transparent quote in seconds.
+    </p>
+
+    <!-- Form -->
+    <form id="quoteForm" class="bg-white p-8 rounded-lg shadow-lg space-y-5 text-left">
+
+      <!-- From Country -->
+      <div>
+        <label for="from" class="block text-gray-700 font-semibold mb-2">From Country</label>
+        <input 
+          id="from"
+          type="text" 
+          placeholder="Enter origin country" 
+          class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-[#0A1F44] focus:outline-none"
+        />
+      </div>
+
+      <!-- To Country -->
+      <div>
+        <label for="to" class="block text-gray-700 font-semibold mb-2">To Country</label>
+        <input 
+          id="to"
+          type="text" 
+          placeholder="Enter destination country" 
+          class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-[#0A1F44] focus:outline-none"
+        />
+      </div>
+
+      <!-- Weight -->
+      <div>
+        <label for="weight" class="block text-gray-700 font-semibold mb-2">Weight (kg)</label>
+        <input 
+          id="weight"
+          type="number" 
+          placeholder="Enter package weight" 
+          class="w-full border border-gray-300 rounded-md p-3 focus:ring-2 focus:ring-[#0A1F44] focus:outline-none"
+        />
+      </div>
+
+      <!-- Shipment Type -->
+     <!-- Shipment Type -->
+<div>
+  <label class="block text-gray-700 font-semibold mb-3">Shipment Type</label>
+
+  <div class="grid grid-cols-3 gap-3">
+    <button type="button" data-type="land"
+      class="ship-btn border rounded-lg py-3 font-semibold hover:bg-[#0A1F44] hover:text-white transition">
+      🚚 Land
+    </button>
+
+    <button type="button" data-type="sea"
+      class="ship-btn border rounded-lg py-3 font-semibold hover:bg-[#0A1F44] hover:text-white transition">
+      🚢 Sea
+    </button>
+
+    <button type="button" data-type="air"
+      class="ship-btn border rounded-lg py-3 font-semibold hover:bg-[#0A1F44] hover:text-white transition">
+      ✈️ Air
+    </button>
+  </div>
+  <p id="result" class="text-center text-lg font-bold text-[#0A1F44] mt-4"></p>
+  <input type="hidden" id="type" />
+</div>
+
+      <!-- Button -->
+      <div class="text-center pt-2">
+        <button 
+          type="submit" 
+          class="bg-blue-600 text-white font-semibold py-3 px-8 rounded-lg hover:opacity-80 transition duration-300"
+        >
+          Get Instant Quote
+        </button>
+      </div>
+    </form>
+  </div>
+</section>
+</section>
+<section class="bg-[#f9fafb] py-16">
+  <div class="max-w-6xl mx-auto flex flex-col lg:flex-row items-center gap-10 px-6">
+    
+    <!-- ✅ IMAGE SECTION (Replace src with your image, e.g. /team.jpg or /warehouse.jpg) -->
+    <div class="flex-1">
+      <img 
+      src="./factory.jpg"
+       alt="Our team and delivery operations" 
+        class="w-full h-[350px] object-cover rounded-lg shadow-lg"
+      />
+    </div>
+
+    <!-- TEXT SECTION -->
+    <div class="flex-1 text-left">
+      <h2 class="text-3xl font-bold text-[#0A1F44] mb-4">About Us</h2>
+      <p class="text-gray-600 mb-6">
+        We are a trusted logistics and shipping company dedicated to delivering excellence across every mile. From local deliveries to global freight, our mission is to simplify your logistics and ensure your packages arrive safely, securely, and on time.
+      </p>
+
+      <h3 class="text-xl font-semibold text-[#0A1F44] mb-2">Our Mission</h3>
+      <p class="text-gray-600 mb-6">
+        To empower businesses and individuals with fast, reliable, and transparent shipping solutions — ensuring peace of mind from pickup to delivery.
+      </p>
+
+      <h3 class="text-xl font-semibold text-[#0A1F44] mb-2">Our Core Values</h3>
+      
+    </div>
+    
+  </div>
+  <div class="pl-[20px]">
+    <div class="space-y-5">
+  <div class="flex items-center gap-3">
+    <img src="./check.png" class="w-5 h-5" />
+    <span> Every shipment handled with care.</span>
+  </div>
+
+  <div class="flex items-center gap-3">
+    <img src="./check.png" class="w-5 h-5" />
+    <span>Delivering on time, every time.</span>
+  </div>
+
+  <div class="flex items-center gap-3">
+    <img src="./check.png" class="w-5 h-5" />
+    <span>Premium Support</span>
+  </div>
+  <div class="flex items-center gap-3">
+    <img src="./check.png" class="w-5 h-5" />
+    <span>A trusted partner you can depend on.</span>
+  </div>
+  <div class="flex items-center gap-3">
+    <img src="./check.png" class="w-5 h-5" />
+    <span>Safety & Security</span>
+  </div>
+  <div class="flex items-center gap-3">
+    <img src="./check.png" class="w-5 h-5" />
+    <span>Transparency & Accountability</span>
+  </div>
+  </div>
+</section>
+<section class="bg-[#0A1F44] py-16 text-white">
+  <div class="max-w-5xl mx-auto px-6">
+    <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">What Our Clients Say</h2>
+
+    <!-- Carousel wrapper -->
+    <div class="relative overflow-hidden">
+      <div id="testimonial-carousel" class="flex flex-nowrap transition-transform duration-700 ease-in-out">
+        <!-- Card 1 -->
+        <div class="testimonial-card min-w-full p-6 md:p-10">
+          <div class="bg-white text-black rounded-xl p-6 md:p-10 shadow-lg">
+            <p class="text-lg md:text-xl mb-4">"Sure Drop delivered our shipment fast and securely. Highly recommended!"</p>
+            <h4 class="font-bold text-blue-900">– John Doe</h4>
+            <p class="text-sm text-gray-600">CEO, Global Imports</p>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="testimonial-card min-w-full p-6 md:p-10">
+          <div class="bg-white text-black rounded-xl p-6 md:p-10 shadow-lg">
+            <p class="text-lg md:text-xl mb-4">"Exceptional service and real-time tracking made everything easy."</p>
+            <h4 class="font-bold text-blue-900">– Jane Smith</h4>
+            <p class="text-sm text-gray-600">Operations Manager, Express Logistics</p>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="testimonial-card min-w-full p-6 md:p-10">
+          <div class="bg-white text-black rounded-xl p-6 md:p-10 shadow-lg">
+            <p class="text-lg md:text-xl mb-4">"Reliable, fast, and professional — we trust Sure Drop with all our shipments."</p>
+            <h4 class="font-bold text-blue-900">– Michael Brown</h4>
+            <p class="text-sm text-gray-600">Founder, QuickShip Co.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Dots -->
+      <div class="flex justify-center gap-3 mt-6">
+        <span class="testimonial-dot w-3 h-3 rounded-full bg-white/50"></span>
+        <span class="testimonial-dot w-3 h-3 rounded-full bg-white/30"></span>
+        <span class="testimonial-dot w-3 h-3 rounded-full bg-white/30"></span>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="contact" class="bg-[#F4F4F4] py-16">
+  <div class="max-w-6xl mx-auto px-6">
+    <!-- Heading -->
+    <div class="text-center mb-10">
+      <h2 class="text-3xl font-bold text-[#0A1F44] mb-2">Get in Touch</h2>
+      <p class="text-gray-600">
+        Have a question or need assistance? Our team is here to help you every step of the way.
+      </p>
+    </div>
+
+    <!-- Grid Layout -->
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 items-start">
+      
+      <!-- Contact Form -->
+      <div class="bg-white p-8 rounded-lg shadow-md">
+        <form class="space-y-5">
+          <!-- Name -->
+          <div>
+            <label for="name" class="block text-sm font-semibold text-[#0A1F44] mb-2">Full Name</label>
+            <input 
+              type="text" 
+              id="name" 
+              placeholder="Enter your full name"
+              class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#B1442E]"
+              required
+            />
+          </div>
+
+          <!-- Email -->
+          <div>
+            <label for="email" class="block text-sm font-semibold text-[#0A1F44] mb-2">Email Address</label>
+            <input 
+              type="email" 
+              id="email" 
+              placeholder="Enter your email"
+              class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#B1442E]"
+              required
+            />
+          </div>
+
+          <!-- Message -->
+          <div>
+            <label for="message" class="block text-sm font-semibold text-[#0A1F44] mb-2">Message</label>
+            <textarea 
+              id="message" 
+              rows="4" 
+              placeholder="Type your message here..."
+              class="w-full p-3 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-[#B1442E]"
+              required
+            ></textarea>
+          </div>
+
+          <!-- Button -->
+          <button 
+            type="submit" 
+            class="w-full bg-blue-600 hover:bg-[#B1442E] text-white font-semibold py-3 rounded-md transition duration-300"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+
+      <!-- Contact Info & Map -->
+      <div class="space-y-6">
+        <div class="bg-white p-8 rounded-lg shadow-md">
+          <h3 class="text-2xl font-semibold text-[#0A1F44] mb-4">Contact Information</h3>
+          <ul class="space-y-3 text-gray-700">
+            <li><strong><i class="fas fa-phone"></i></strong> +1 404 423 7857</li>
+            <li><strong><i class="fas fa-envelope"></i>
+</strong> Suredropdeliverymail@gmail.com</li>
+            <li><strong><i class="fas fa-map-marker-alt"></i></strong> 6352 Doniphan Dr, El Paso, TX 79932, United States</li>
+          </ul>
+        </div>
+
+        <!-- Map -->
+        <div class="rounded-lg overflow-hidden shadow-md">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d423286.27407367654!2d-118.69193035397125!3d34.02073049576083!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2c0b7a3e5c3b3%3A0x3b4f2e2dc4ff6f0a!2sLos%20Angeles%2C%20CA%2C%20USA!5e0!3m2!1sen!2sus!4v1728312456000!5m2!1sen!2sus"
+    width="100%"
+    height="250"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade"
+  ></iframe>
+</div>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+        <footer class="bg-[#0A1F44] text-white py-12 mt-auto transition-all duration-300 ease-in-out">
+            <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div class="transition-transform duration-300 hover:scale-105">
+                    <img src="./logos.jpeg" alt="Company Logo" class="w-32 mb-4" />
+                    <p class="text-gray-300 text-sm">
+                        Your trusted logistics partner for fast, safe, and reliable delivery worldwide.
+                    </p>
+                </div>
+                <div class="transition-transform duration-300 hover:scale-105">
+                    <h4 class="text-lg font-semibold mb-4">Quick Links</h4>
+                    <ul class="space-y-2 text-gray-300 text-sm">
+                        <li><a href="./index.html" class="hover:text-[#B1442E] transition-colors duration-300">Home</a></li>
+                        <li><a href="#services" class="hover:text-[#B1442E] transition-colors duration-300">Services</a></li>
+                        <li><a href="#track" class="hover:text-[#B1442E] transition-colors duration-300">Track Shipment</a></li>
+                        <li><a href="#contact" class="hover:text-[#B1442E] transition-colors duration-300">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="transition-transform duration-300 hover:scale-105">
+                    <h4 class="text-lg font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-2 text-gray-300 text-sm">
+                        <li><a href="#" class="hover:text-[#B1442E] transition-colors duration-300">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-[#B1442E] transition-colors duration-300">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="transition-transform duration-300 hover:scale-105">
+                    <h4 class="text-lg font-semibold mb-4">Follow Us</h4>
+                    <div class="flex space-x-6">
+                        <a href="#" class="hover:text-[#B1442E] text-2xl transition-colors duration-300"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-[#B1442E] text-2xl transition-colors duration-300"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-[#B1442E] text-2xl transition-colors duration-300"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-[#B1442E] text-2xl transition-colors duration-300"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-700 mt-10 pt-6 text-center text-gray-400 text-sm transition-opacity duration-300 hover:opacity-75">
+                ©️ 2026 Sure Drop Logistics. All Rights Reserved.
+            </div>
+        </footer>
+    </div>
+    <!-- Scroll to Top Button -->
+<!-- Scroll to Top Button -->
+<div id="scrollToTopWrapper" class="fixed bottom-6 right-6 flex flex-col items-center opacity-0 pointer-events-none transition-opacity duration-300 z-50">
+  <button id="scrollToTopBtn" class="w-12 h-12 bg-[#F5F5F0] text-gray-800 rounded-full shadow-lg flex items-center justify-center hover:bg-gray-200 transition-colors duration-300">
+    <!-- SVG Arrow Up -->
+    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="w-6 h-6">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" />
+    </svg>
+  </button>
+ 
+
+
+    <script src="./index.js"></script>
+</body>
+</html>
